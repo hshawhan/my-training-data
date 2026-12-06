@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:38:57.174410",
+  "generated_at": "2026-12-06T20:56:36.834874",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -701,6 +701,79 @@
           "max_hr": 158,
           "avg_cadence": 93.0,
           "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i219121082",
+      "date": "2026-12-06",
+      "type": "Run",
+      "name": "New Orleans - W4 Sun Easy Run #2 - 4.5mi Easy",
+      "interval_summary": [
+        "4x 9m20s 145bpm",
+        "1x 4m30s 151bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "560s@145bpm96rpm",
+          "duration_secs": 577,
+          "avg_hr": 135,
+          "max_hr": 144,
+          "avg_cadence": 94.389946,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 144,
+          "max_hr": 144,
+          "avg_cadence": 97.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "560s@145bpm96rpm",
+          "duration_secs": 544,
+          "avg_hr": 146,
+          "max_hr": 149,
+          "avg_cadence": 96.20956,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "560s@145bpm96rpm",
+          "duration_secs": 552,
+          "avg_hr": 149,
+          "max_hr": 152,
+          "avg_cadence": 96.608696,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "560s@145bpm96rpm",
+          "duration_secs": 568,
+          "avg_hr": 151,
+          "max_hr": 154,
+          "avg_cadence": 95.860214,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "270s@151bpm97rpm",
+          "duration_secs": 270,
+          "avg_hr": 151,
+          "max_hr": 153,
+          "avg_cadence": 96.566666,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 151,
+          "max_hr": 151,
+          "avg_cadence": 98.0,
+          "zone": 2
         }
       ]
     }
