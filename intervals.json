@@ -1,89 +1,10 @@
 {
-  "generated_at": "2026-12-08T23:32:48.687985",
+  "generated_at": "2026-12-09T07:57:39.368406",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214342981",
-      "date": "2026-11-24",
-      "type": "Run",
-      "name": "New Orleans - W2 Tue Easy Run - 5.5mi Easy Run",
-      "interval_summary": [
-        "2x 10m34s 128bpm",
-        "1x 26m11s 128bpm",
-        "1x 17m57s 126bpm",
-        "1x 20m26s 126bpm",
-        "1x 7m24s 127bpm",
-        "1x 6m8s 122bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "634s@128bpm90rpm",
-          "duration_secs": 654,
-          "avg_hr": 122,
-          "max_hr": 133,
-          "avg_cadence": 89.87208,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "634s@128bpm90rpm",
-          "duration_secs": 614,
-          "avg_hr": 133,
-          "max_hr": 144,
-          "avg_cadence": 90.93974,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "1571s@128bpm90rpm",
-          "duration_secs": 1571,
-          "avg_hr": 128,
-          "max_hr": 136,
-          "avg_cadence": 89.99678,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "1077s@126bpm89rpm",
-          "duration_secs": 1077,
-          "avg_hr": 126,
-          "max_hr": 137,
-          "avg_cadence": 88.72667,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "1226s@126bpm89rpm",
-          "duration_secs": 1226,
-          "avg_hr": 126,
-          "max_hr": 140,
-          "avg_cadence": 88.88614,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "444s@127bpm90rpm",
-          "duration_secs": 444,
-          "avg_hr": 127,
-          "max_hr": 135,
-          "avg_cadence": 90.37288,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "368s@122bpm87rpm",
-          "duration_secs": 368,
-          "avg_hr": 122,
-          "max_hr": 135,
-          "avg_cadence": 86.72789,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i214680696",
       "date": "2026-11-25",
@@ -652,6 +573,138 @@
           "avg_hr": 151,
           "max_hr": 151,
           "avg_cadence": 98.0,
+          "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i220198019",
+      "date": "2026-12-08",
+      "type": "Run",
+      "name": "New Orleans - W3 Tue Intervals - 800m Repeats",
+      "interval_summary": [
+        "1x 38m48s 132bpm",
+        "5x 3m25s 166bpm",
+        "1x 11m3s 142bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2328s@132bpm95rpm",
+          "duration_secs": 2328,
+          "avg_hr": 132,
+          "max_hr": 150,
+          "avg_cadence": 94.65289,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 92,
+          "avg_hr": 151,
+          "max_hr": 161,
+          "avg_cadence": 91.521736,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "205s@166bpm94rpm",
+          "duration_secs": 203,
+          "avg_hr": 165,
+          "max_hr": 170,
+          "avg_cadence": 97.36453,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 541,
+          "avg_hr": 151,
+          "max_hr": 170,
+          "avg_cadence": 70.51087,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "205s@166bpm94rpm",
+          "duration_secs": 207,
+          "avg_hr": 162,
+          "max_hr": 170,
+          "avg_cadence": 90.46829,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 91,
+          "avg_hr": 155,
+          "max_hr": 169,
+          "avg_cadence": 86.63736,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "205s@166bpm94rpm",
+          "duration_secs": 207,
+          "avg_hr": 169,
+          "max_hr": 176,
+          "avg_cadence": 95.16908,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 309,
+          "avg_hr": 150,
+          "max_hr": 173,
+          "avg_cadence": 47.5,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "205s@166bpm94rpm",
+          "duration_secs": 204,
+          "avg_hr": 164,
+          "max_hr": 173,
+          "avg_cadence": 93.411766,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 92,
+          "avg_hr": 159,
+          "max_hr": 172,
+          "avg_cadence": 47.673912,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "205s@166bpm94rpm",
+          "duration_secs": 204,
+          "avg_hr": 169,
+          "max_hr": 176,
+          "avg_cadence": 95.2598,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 705,
+          "avg_hr": 155,
+          "max_hr": 175,
+          "avg_cadence": 52.285713,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "663s@142bpm90rpm",
+          "duration_secs": 663,
+          "avg_hr": 142,
+          "max_hr": 148,
+          "avg_cadence": 90.20362,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2,
+          "avg_hr": 144,
+          "max_hr": 144,
+          "avg_cadence": 90.0,
           "zone": 2
         }
       ]
