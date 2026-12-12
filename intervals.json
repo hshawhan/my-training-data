@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:27:36.971809",
+  "generated_at": "2026-12-12T11:23:58.172394",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -685,6 +685,62 @@
           "max_hr": 144,
           "avg_cadence": 98.0,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i221463760",
+      "date": "2026-12-11",
+      "type": "Run",
+      "name": "New Orleans - W4 Fri Easy Run #3 - 4mi Easy Ru",
+      "interval_summary": [
+        "3x 11m23s 132bpm",
+        "1x 13m46s 131bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "683s@132bpm91rpm",
+          "duration_secs": 714,
+          "avg_hr": 129,
+          "max_hr": 145,
+          "avg_cadence": 91.180275,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "683s@132bpm91rpm",
+          "duration_secs": 681,
+          "avg_hr": 133,
+          "max_hr": 143,
+          "avg_cadence": 90.689125,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "826s@131bpm89rpm",
+          "duration_secs": 826,
+          "avg_hr": 131,
+          "max_hr": 140,
+          "avg_cadence": 89.129654,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "683s@132bpm91rpm",
+          "duration_secs": 653,
+          "avg_hr": 133,
+          "max_hr": 140,
+          "avg_cadence": 91.783745,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 128,
+          "max_hr": 128,
+          "avg_cadence": 90.0,
+          "zone": 1
         }
       ]
     }
