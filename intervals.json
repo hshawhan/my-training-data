@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:07:44.498045",
+  "generated_at": "2026-12-13T17:42:02.516173",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -878,6 +878,71 @@
           "avg_hr": 136,
           "max_hr": 136,
           "avg_cadence": 91.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i222199849",
+      "date": "2026-12-13",
+      "type": "Run",
+      "name": "New Orleans - W4 Sun Easy Run - 4.5mi Easy Run",
+      "interval_summary": [
+        "4x 10m20s 135bpm",
+        "1x 5m22s 134bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "620s@135bpm93rpm",
+          "duration_secs": 617,
+          "avg_hr": 131,
+          "max_hr": 142,
+          "avg_cadence": 92.391014,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 136,
+          "max_hr": 136,
+          "avg_cadence": 94.0,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "620s@135bpm93rpm",
+          "duration_secs": 622,
+          "avg_hr": 136,
+          "max_hr": 143,
+          "avg_cadence": 92.55518,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "620s@135bpm93rpm",
+          "duration_secs": 609,
+          "avg_hr": 137,
+          "max_hr": 144,
+          "avg_cadence": 93.22758,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "620s@135bpm93rpm",
+          "duration_secs": 633,
+          "avg_hr": 134,
+          "max_hr": 138,
+          "avg_cadence": 93.71406,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "322s@134bpm93rpm",
+          "duration_secs": 322,
+          "avg_hr": 134,
+          "max_hr": 139,
+          "avg_cadence": 93.17391,
           "zone": 1
         }
       ]
