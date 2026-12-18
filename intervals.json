@@ -1,74 +1,10 @@
 {
-  "generated_at": "2026-12-17T23:05:15.025940",
+  "generated_at": "2026-12-18T02:19:09.572844",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218024350",
-      "date": "2026-12-03",
-      "type": "Run",
-      "name": "New Orleans - W3 Thu Easy Run #2 - 3.75mi Easy",
-      "interval_summary": [
-        "3x 10m10s 138bpm",
-        "1x 7m33s 144bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "610s@138bpm91rpm",
-          "duration_secs": 641,
-          "avg_hr": 131,
-          "max_hr": 143,
-          "avg_cadence": 89.645485,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 134,
-          "max_hr": 134,
-          "avg_cadence": 93.0,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "610s@138bpm91rpm",
-          "duration_secs": 586,
-          "avg_hr": 140,
-          "max_hr": 149,
-          "avg_cadence": 92.66553,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "610s@138bpm91rpm",
-          "duration_secs": 602,
-          "avg_hr": 143,
-          "max_hr": 150,
-          "avg_cadence": 91.88982,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "453s@144bpm92rpm",
-          "duration_secs": 453,
-          "avg_hr": 144,
-          "max_hr": 148,
-          "avg_cadence": 92.251114,
-          "zone": 2
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 145,
-          "max_hr": 145,
-          "avg_cadence": 93.0,
-          "zone": 2
-        }
-      ]
-    },
     {
       "activity_id": "i218208651",
       "date": "2026-12-04",
@@ -900,6 +836,75 @@
           "max_hr": 144,
           "avg_cadence": 89.0,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i224271292",
+      "date": "2026-12-17",
+      "type": "Run",
+      "name": "New Orleans - W5 Thu Easy Run #2 - 4.5mi Easy",
+      "interval_summary": [
+        "1x 36m32s 129bpm",
+        "2x 10m25s 136bpm",
+        "1x 22m17s 138bpm",
+        "1x 5m13s 141bpm",
+        "1x 3s 140bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2192s@129bpm91rpm",
+          "duration_secs": 2192,
+          "avg_hr": 129,
+          "max_hr": 153,
+          "avg_cadence": 90.58524,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "625s@136bpm89rpm",
+          "duration_secs": 626,
+          "avg_hr": 130,
+          "max_hr": 142,
+          "avg_cadence": 89.632355,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "625s@136bpm89rpm",
+          "duration_secs": 624,
+          "avg_hr": 142,
+          "max_hr": 149,
+          "avg_cadence": 89.02769,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1337s@138bpm90rpm",
+          "duration_secs": 1337,
+          "avg_hr": 138,
+          "max_hr": 152,
+          "avg_cadence": 90.123375,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "313s@141bpm92rpm",
+          "duration_secs": 313,
+          "avg_hr": 141,
+          "max_hr": 145,
+          "avg_cadence": 92.089455,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "3s@140bpm92rpm",
+          "duration_secs": 3,
+          "avg_hr": 140,
+          "max_hr": 140,
+          "avg_cadence": 92.333336,
+          "zone": 1
         }
       ]
     }
