@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:57:07.948526",
+  "generated_at": "2026-12-18T23:26:43.867763",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -904,6 +904,87 @@
           "avg_hr": 140,
           "max_hr": 140,
           "avg_cadence": 92.333336,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i224659847",
+      "date": "2026-12-18",
+      "type": "Run",
+      "name": "New Orleans - W5 Fri Intervals - Mile Repeats",
+      "interval_summary": [
+        "1x 7m26s 142bpm",
+        "2x 7m 166bpm",
+        "1x 5m29s 142bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "446s@142bpm96rpm",
+          "duration_secs": 446,
+          "avg_hr": 142,
+          "max_hr": 152,
+          "avg_cadence": 96.28924,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 91,
+          "avg_hr": 121,
+          "max_hr": 149,
+          "avg_cadence": 56.197803,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "420s@166bpm97rpm",
+          "duration_secs": 410,
+          "avg_hr": 164,
+          "max_hr": 173,
+          "avg_cadence": 96.765854,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 121,
+          "avg_hr": 150,
+          "max_hr": 174,
+          "avg_cadence": 43.619835,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "420s@166bpm97rpm",
+          "duration_secs": 430,
+          "avg_hr": 168,
+          "max_hr": 175,
+          "avg_cadence": 97.31628,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 122,
+          "avg_hr": 153,
+          "max_hr": 175,
+          "avg_cadence": 47.188526,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "329s@142bpm88rpm",
+          "duration_secs": 329,
+          "avg_hr": 142,
+          "max_hr": 149,
+          "avg_cadence": 87.6079,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 143,
+          "max_hr": 143,
+          "avg_cadence": 89.0,
           "zone": 1
         }
       ]
