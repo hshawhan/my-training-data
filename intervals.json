@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:27:54.811553",
+  "generated_at": "2026-12-19T14:30:02.476835",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -931,6 +931,100 @@
           "max_hr": 143,
           "avg_cadence": 89.0,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i224889505",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "New Orleans - W5 Sat Long Run - 6.5mi Long Run",
+      "interval_summary": [
+        "5x 10m34s 139bpm",
+        "1x 19m28s 141bpm",
+        "1x 5m5s 150bpm",
+        "1x 1s 155bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "634s@139bpm92rpm",
+          "duration_secs": 618,
+          "avg_hr": 139,
+          "max_hr": 157,
+          "avg_cadence": 92.0098,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 145,
+          "max_hr": 145,
+          "avg_cadence": 91.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "634s@139bpm92rpm",
+          "duration_secs": 635,
+          "avg_hr": 140,
+          "max_hr": 155,
+          "avg_cadence": 91.84567,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "634s@139bpm92rpm",
+          "duration_secs": 605,
+          "avg_hr": 139,
+          "max_hr": 148,
+          "avg_cadence": 92.60826,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "634s@139bpm92rpm",
+          "duration_secs": 630,
+          "avg_hr": 139,
+          "max_hr": 146,
+          "avg_cadence": 91.384125,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "634s@139bpm92rpm",
+          "duration_secs": 682,
+          "avg_hr": 137,
+          "max_hr": 143,
+          "avg_cadence": 90.92355,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1168s@141bpm92rpm",
+          "duration_secs": 1168,
+          "avg_hr": 141,
+          "max_hr": 147,
+          "avg_cadence": 92.008514,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "305s@150bpm93rpm",
+          "duration_secs": 305,
+          "avg_hr": 150,
+          "max_hr": 164,
+          "avg_cadence": 93.40328,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "1s@155bpm94rpm",
+          "duration_secs": 1,
+          "avg_hr": 155,
+          "max_hr": 155,
+          "avg_cadence": 94.0,
+          "zone": 3
         }
       ]
     }
