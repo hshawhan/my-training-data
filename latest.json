@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T00:06:08.659247",
+    "last_updated": "2026-12-20T04:59:50.957898",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.104"
@@ -130,7 +130,7 @@
     },
     "phase_context": {
       "phase": "Build",
-      "phase_week": 1,
+      "phase_week": 3,
       "amber_threshold": 3,
       "modifier_applied": "build_loosened"
     },
@@ -141,9 +141,9 @@
   },
   "history": {
     "available": true,
-    "last_generated": "2026-11-16",
-    "age_days": 33,
-    "total_months": 18,
+    "last_generated": "2026-12-20",
+    "age_days": 0,
+    "total_months": 19,
     "history_confidence": "high"
   },
   "summary": {
@@ -439,8 +439,8 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": null,
-          "acwr_trend": null,
+          "ctl_slope": 0.35,
+          "acwr_trend": "falling",
           "hard_day_pattern": 1.7,
           "weeks_available": 4
         },
@@ -457,8 +457,8 @@
         "data_quality": "good",
         "stream_agreement": null
       },
-      "previous_phase": null,
-      "phase_duration_weeks": 1,
+      "previous_phase": "Build",
+      "phase_duration_weeks": 3,
       "dossier_declared": null,
       "dossier_agreement": null
     },
@@ -487,7 +487,7 @@
     "p_max": null,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T00:06:08.658224",
+    "calculation_timestamp": "2026-12-20T04:59:50.957165",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
