@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:53:57.438752",
+  "generated_at": "2026-12-21T18:39:23.608897",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -896,6 +896,88 @@
           "avg_hr": 137,
           "max_hr": 137,
           "avg_cadence": 91.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225934917",
+      "date": "2026-12-21",
+      "type": "Run",
+      "name": "New Orleans - W6 Mon Easy Run - 7mi Easy Run (",
+      "interval_summary": [
+        "7x 10m32s 136bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 673,
+          "avg_hr": 139,
+          "max_hr": 157,
+          "avg_cadence": 92.22275,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 611,
+          "avg_hr": 135,
+          "max_hr": 140,
+          "avg_cadence": 92.11881,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 613,
+          "avg_hr": 135,
+          "max_hr": 140,
+          "avg_cadence": 91.69984,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 626,
+          "avg_hr": 136,
+          "max_hr": 139,
+          "avg_cadence": 90.383385,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 635,
+          "avg_hr": 134,
+          "max_hr": 141,
+          "avg_cadence": 89.79685,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 635,
+          "avg_hr": 135,
+          "max_hr": 139,
+          "avg_cadence": 88.92846,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "632s@136bpm91rpm",
+          "duration_secs": 632,
+          "avg_hr": 136,
+          "max_hr": 140,
+          "avg_cadence": 89.18987,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 137,
+          "max_hr": 137,
+          "avg_cadence": 89.0,
           "zone": 1
         }
       ]
