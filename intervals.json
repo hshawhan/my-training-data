@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:02:49.937790",
+  "generated_at": "2026-12-23T20:41:27.768422",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -950,6 +950,62 @@
           "max_hr": 171,
           "avg_cadence": 93.05102,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i226985525",
+      "date": "2026-12-23",
+      "type": "Run",
+      "name": "Akron - W6 Wed Easy Run #4 - 3.25mi Easy",
+      "interval_summary": [
+        "3x 9m55s 144bpm",
+        "1x 2m38s 141bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "595s@144bpm93rpm",
+          "duration_secs": 586,
+          "avg_hr": 151,
+          "max_hr": 165,
+          "avg_cadence": 93.20648,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 148,
+          "max_hr": 148,
+          "avg_cadence": 93.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "595s@144bpm93rpm",
+          "duration_secs": 596,
+          "avg_hr": 143,
+          "max_hr": 157,
+          "avg_cadence": 93.14262,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "595s@144bpm93rpm",
+          "duration_secs": 603,
+          "avg_hr": 139,
+          "max_hr": 147,
+          "avg_cadence": 91.99668,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "158s@141bpm90rpm",
+          "duration_secs": 158,
+          "avg_hr": 141,
+          "max_hr": 151,
+          "avg_cadence": 89.79592,
+          "zone": 1
         }
       ]
     }
