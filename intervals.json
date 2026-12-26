@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:31:31.078236",
+  "generated_at": "2026-12-26T21:05:43.031551",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -870,6 +870,153 @@
           "avg_hr": 137,
           "max_hr": 138,
           "avg_cadence": 90.5,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i228174467",
+      "date": "2026-12-26",
+      "type": "Run",
+      "name": "New Orleans - W6 Sat Long Run - Half Marathon",
+      "interval_summary": [
+        "7x 10m4s 138bpm",
+        "6x 8m5s 158bpm",
+        "1x 62s 139bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 626,
+          "avg_hr": 128,
+          "max_hr": 142,
+          "avg_cadence": 91.40296,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 594,
+          "avg_hr": 134,
+          "max_hr": 144,
+          "avg_cadence": 92.1633,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 576,
+          "avg_hr": 137,
+          "max_hr": 144,
+          "avg_cadence": 89.99826,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 577,
+          "avg_hr": 140,
+          "max_hr": 146,
+          "avg_cadence": 89.923744,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 502,
+          "avg_hr": 150,
+          "max_hr": 154,
+          "avg_cadence": 91.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 506,
+          "avg_hr": 153,
+          "max_hr": 159,
+          "avg_cadence": 91.49605,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 494,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "avg_cadence": 91.87247,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 462,
+          "avg_hr": 161,
+          "max_hr": 165,
+          "avg_cadence": 93.2013,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 465,
+          "avg_hr": 164,
+          "max_hr": 167,
+          "avg_cadence": 95.63441,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "485s@158bpm93rpm",
+          "duration_secs": 481,
+          "avg_hr": 165,
+          "max_hr": 169,
+          "avg_cadence": 96.223656,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 637,
+          "avg_hr": 145,
+          "max_hr": 167,
+          "avg_cadence": 89.28278,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 589,
+          "avg_hr": 142,
+          "max_hr": 151,
+          "avg_cadence": 91.00172,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "604s@138bpm91rpm",
+          "duration_secs": 630,
+          "avg_hr": 138,
+          "max_hr": 143,
+          "avg_cadence": 90.9563,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "62s@139bpm91rpm",
+          "duration_secs": 62,
+          "avg_hr": 139,
+          "max_hr": 141,
+          "avg_cadence": 91.370964,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 138,
+          "max_hr": 138,
+          "avg_cadence": 89.0,
           "zone": 1
         }
       ]
