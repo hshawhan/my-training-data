@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:00:12.983675",
+  "generated_at": "2026-12-27T22:49:44.048689",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -879,6 +879,63 @@
           "avg_hr": 138,
           "max_hr": 138,
           "avg_cadence": 89.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i228614426",
+      "date": "2026-12-27",
+      "type": "Run",
+      "name": "New Orleans - W6 Sun Easy Run #2 - 3.75mi Easy",
+      "interval_summary": [
+        "2x 9m57s 133bpm",
+        "1x 12m23s 127bpm",
+        "1x 7m52s 131bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "597s@133bpm91rpm",
+          "duration_secs": 593,
+          "avg_hr": 134,
+          "max_hr": 159,
+          "avg_cadence": 92.36426,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "743s@127bpm90rpm",
+          "duration_secs": 743,
+          "avg_hr": 127,
+          "max_hr": 135,
+          "avg_cadence": 89.686646,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "597s@133bpm91rpm",
+          "duration_secs": 600,
+          "avg_hr": 132,
+          "max_hr": 137,
+          "avg_cadence": 90.125,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "472s@131bpm91rpm",
+          "duration_secs": 472,
+          "avg_hr": 131,
+          "max_hr": 134,
+          "avg_cadence": 91.08647,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 133,
+          "max_hr": 133,
+          "avg_cadence": 93.0,
           "zone": 1
         }
       ]
