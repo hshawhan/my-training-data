@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:40:18.181391",
+  "generated_at": "2026-12-30T07:19:34.753886",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -1000,6 +1000,66 @@
           "avg_hr": 143,
           "max_hr": 143,
           "avg_cadence": 91.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i229698237",
+      "date": "2026-12-29",
+      "type": "Run",
+      "name": "New Orleans - W7 Tue Easy Run #3 - 3.25mi Easy",
+      "interval_summary": [
+        "1x 15m21s 133bpm",
+        "1x 17m24s 130bpm",
+        "1x 25m4s 134bpm",
+        "1x 2m43s 136bpm",
+        "1x 27s 128bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "921s@133bpm90rpm",
+          "duration_secs": 921,
+          "avg_hr": 133,
+          "max_hr": 160,
+          "avg_cadence": 90.17987,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1044s@130bpm91rpm",
+          "duration_secs": 1044,
+          "avg_hr": 130,
+          "max_hr": 157,
+          "avg_cadence": 90.71684,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1504s@134bpm90rpm",
+          "duration_secs": 1504,
+          "avg_hr": 134,
+          "max_hr": 149,
+          "avg_cadence": 89.62729,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "163s@136bpm89rpm",
+          "duration_secs": 163,
+          "avg_hr": 136,
+          "max_hr": 142,
+          "avg_cadence": 89.27608,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "27s@128bpm87rpm",
+          "duration_secs": 27,
+          "avg_hr": 128,
+          "max_hr": 129,
+          "avg_cadence": 86.96296,
           "zone": 1
         }
       ]
