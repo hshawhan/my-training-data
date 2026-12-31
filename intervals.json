@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:35:04.037656",
+  "generated_at": "2026-12-31T01:57:59.425749",
   "version": "3.104",
   "script_hash": "74e1c7fc0294",
   "scan_hours": 72,
@@ -1060,6 +1060,72 @@
           "avg_hr": 128,
           "max_hr": 129,
           "avg_cadence": 86.96296,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i230155783",
+      "date": "2026-12-30",
+      "type": "Run",
+      "name": "New Orleans - W7 Wed Easy Run - 4mi Easy Run (",
+      "interval_summary": [
+        "5x 10m6s 135bpm",
+        "1x 3s 134bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "606s@135bpm91rpm",
+          "duration_secs": 605,
+          "avg_hr": 133,
+          "max_hr": 158,
+          "avg_cadence": 90.73869,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "606s@135bpm91rpm",
+          "duration_secs": 595,
+          "avg_hr": 135,
+          "max_hr": 143,
+          "avg_cadence": 90.234375,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "606s@135bpm91rpm",
+          "duration_secs": 594,
+          "avg_hr": 135,
+          "max_hr": 141,
+          "avg_cadence": 92.328285,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "606s@135bpm91rpm",
+          "duration_secs": 607,
+          "avg_hr": 136,
+          "max_hr": 141,
+          "avg_cadence": 90.69687,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "606s@135bpm91rpm",
+          "duration_secs": 628,
+          "avg_hr": 134,
+          "max_hr": 140,
+          "avg_cadence": 88.65545,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "3s@134bpm88rpm",
+          "duration_secs": 3,
+          "avg_hr": 134,
+          "max_hr": 134,
+          "avg_cadence": 87.666664,
           "zone": 1
         }
       ]
